@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Application — BuildBotics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+</head>
+<style>
+  :root{ --bg:#0b1220; --panel:rgba(255,255,255,0.03); --accent1:#c86bf3; --accent2:#4f8dfd; --accent3:#2ce3c8 }
+  *{box-sizing:border-box;font-family:"Bricolage Grotesque",sans-serif;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:#eaf6ff}
+  header{position:fixed;top:0;left:0;right:0;height:69px;background:#131e35;display:flex;align-items:center;justify-content:space-between;padding:0 20px;filter:drop-shadow(2px 2px 10px #04060c);z-index:999}
+  header h1{font-size:40px;font-weight:1000;background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .headerlinks{display:flex;padding-right:20px;gap:12px}
+  .headerlinks a{
+    display:inline-flex;align-items:center;justify-content:center;
+    text-decoration:none;color:#eaf6ff;font-weight:700;
+    padding:6px 10px;min-width:64px;height:30px;line-height:1;
+    border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.04);
+    box-shadow:0 6px 18px rgba(0,0,0,0.25);
+    transition: transform 280ms cubic-bezier(.2,.9,.2,1), background 320ms ease, color 240ms ease, box-shadow 320ms ease;
+    will-change:transform, background, color;
+  }
+  .headerlinks a:hover,
+  .headerlinks a:focus{
+    transform: translateY(-3px) scale(1.04);
+    background: linear-gradient(90deg,#2ce3c8,#4f8dfd,#c86bf3);
+    color: #031021;
+    box-shadow: 0 18px 40px rgba(46,138,255,0.12);
+    outline: none;
+  }
+  .headerlinks a:active{ transform: translateY(-1px) scale(0.995); }
+  .headerlinks a:focus-visible{ box-shadow: 0 0 0 4px rgba(44,236,200,0.12); }
+  @media (max-width:900px){ .headerlinks a{ min-width:52px; height:30px; padding:6px 10px; font-size:0.95rem } }
+
+  main{padding:110px 20px 60px;max-width:1100px;margin:0 auto}
+  .panel{background:var(--panel);border:1px solid rgba(0,234,255,0.06);border-radius:14px;padding:28px;box-shadow:0 8px 40px rgba(0,234,255,0.02)}
+
+  .page-title{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+  .page-title h2{font-size:2.6rem;margin:0;background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .page-desc{color:#bfefff;font-size:1.05rem}
+
+  form{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+  label{display:block;color:#dff7ff;margin-bottom:8px;font-weight:600}
+  input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:#eaf6ff;outline:none;font-size:1rem}
+  /* make select controls and their options high-contrast and consistent with theme */
+  select{background:rgba(255,255,255,0.02);color:#eaf6ff;-webkit-appearance:none;-moz-appearance:none;appearance:none}
+  /* options styling (browsers vary; this improves contrast in most modern browsers) */
+  option{background:#0b1220;color:#eaf6ff}
+  option:checked{background:#08111a;color:#eaf6ff}
+  textarea{min-height:120px;resize:vertical}
+
+  .full{grid-column:1/-1}
+  .actions{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:8px}
+  .btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;padding:12px 18px;border-radius:10px;border:none;font-weight:800;cursor:pointer}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+  /* responsive: stack fields on small screens */
+  @media (max-width:900px){
+    form{grid-template-columns:1fr}
+    .actions{justify-content:stretch}
+    .actions .btn{width:100%}
+  }
+
+  /* small helper text */
+  .muted{color:#9ecfe6;font-size:0.95rem}
+
+  footer{margin-top:28px;text-align:center;color:#8adfff;padding:18px}
+
+</style>
+
+<body>
+  <header>
+    <h1>BUILDBOTICS</h1>
+    <div class="headerlinks">
+      <a href="index.html">Home</a>
+      <a href="signin.html">Sign In</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="panel">
+      <div class="page-title">
+        <h2>Join BuildBotics — Application</h2>
+        <div class="page-desc muted">Fill this form to apply for membership or roles in club projects.</div>
+      </div>
+
+      <form id="applicationForm">
+        <div>
+          <label for="fullname">Full name</label>
+          <input id="fullname" name="fullname" type="text" placeholder="Your full name" required>
+        </div>
+
+        <div>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div>
+          <label for="trade">Trade / Department</label>
+          <select id="trade" name="trade" required>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="Civil">Civil</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="semester">Semester</label>
+          <select id="semester" name="semester" required>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="role">Role you want</label>
+          <select id="role" name="role" required>
+            <option value="Member">Member</option>
+            <option value="Project Lead">Project Lead</option>
+            <option value="Developer">Developer</option>
+            <option value="Designer">Designer</option>
+            <option value="Mentor">Mentor</option>
+          </select>
+        </div>
+
+        <div class="full">
+          <label for="pastproject">Past project / experience</label>
+          <textarea id="pastproject" name="pastproject" placeholder="Describe any projects or experience" required></textarea>
+        </div>
+
+        <div>
+          <label for="meetdate">Available date for meeting</label>
+          <input id="meetdate" name="meetdate" type="date" required>
+        </div>
+
+        <div>
+          <label for="contact">Contact phone (optional)</label>
+          <input id="contact" name="contact" type="text" placeholder="+91 12345 67890">
+        </div>
+
+        <div class="full">
+          <div class="muted">By submitting you agree to be contacted by BuildBotics for follow-up.</div>
+        </div>
+
+        <div class="full actions">
+          <button type="button" class="btn ghost" onclick="location.href='index.html'">Cancel</button>
+          <button type="submit" class="btn">Submit Application</button>
+        </div>
+      </form>
+    </div>
+
+    <footer>© 2025 BuildBotics | Innovate • Build • Conquer</footer>
+  </main>
+
+  <script>
+    document.getElementById('applicationForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const obj = Object.fromEntries(data.entries());
+      // Demo: show a short summary and log the submission
+      alert('Application submitted — we will contact you soon. Thank you, ' + obj.fullname + '!');
+      console.log('Application data:', obj);
+      e.target.reset();
+    });
+  </script>
+</body>
+
+</html>

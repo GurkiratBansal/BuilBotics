@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buildbotics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+
+
+</head>
+<style>
+    /* NEWSLETTER SECTION */
+.newsletter-section {
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newsletter-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #2ce3c880;
+    padding: 40px 45px;
+    border-radius: 18px;
+    position:right;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(44, 227, 200, 0.25);
+}
+
+.newsletter-box h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+.newsletter-box p {
+    font-size: 1.2rem;
+    color: #d7eaff;
+    margin-bottom: 10px;
+}
+
+.newsletter-box ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.newsletter-box ul li {
+    font-size: 1.1rem;
+    color: #aaddff;
+    margin: 6px 0;
+}
+
+.newsletter-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: linear-gradient(90deg, #2ce3c8, #4f8dfd, #c86bf3);
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.25s ease;
+}
+
+.newsletter-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #2ce3c8;
+}
+/* NEWSLETTER SECTION */
+.newsletter-section {
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newsletter-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #2ce3c880;
+    padding: 40px 45px;
+    border-radius: 18px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(44, 227, 200, 0.25);
+}
+
+.newsletter-box h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+.newsletter-box p {
+    font-size: 1.2rem;
+    color: #d7eaff;
+    margin-bottom: 10px;
+}
+
+.newsletter-box ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.newsletter-box ul li {
+    font-size: 1.1rem;
+    color: #aaddff;
+    margin: 6px 0;
+}
+
+.newsletter-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: linear-gradient(90deg, #2ce3c8, #4f8dfd, #c86bf3);
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.25s ease;
+}
+
+.newsletter-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #2ce3c8;
+}
+/* NEWSLETTER SECTION */
+.newsletter-section {
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newsletter-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #2ce3c880;
+    padding: 40px 45px;
+    border-radius: 18px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(44, 227, 200, 0.25);
+}
+
+.newsletter-box h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+.newsletter-box p {
+    font-size: 1.2rem;
+    color: #d7eaff;
+    margin-bottom: 10px;
+}
+
+.newsletter-box ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.newsletter-box ul li {
+    font-size: 1.1rem;
+    color: #aaddff;
+    margin: 6px 0;
+}
+
+.newsletter-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: linear-gradient(90deg, #2ce3c8, #4f8dfd, #c86bf3);
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.25s ease;
+}
+
+.newsletter-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #2ce3c8;
+}
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    * {
+        padding: 0;
+        margin: 0;
+        border: 0;
+        font-family: "Bricolage Grotesque", sans-serif;
+
+    }
+
+
+    body {
+        background-color: #0b1220;
+        color: white;
+    }
+    /* TIMELINE SECTION */
+.timeline-container {
+    width: 80%;
+    margin: 0 auto;
+    position: relative;
+    border-left: 3px solid #2ce3c8;
+    padding-left: 40px;
+}
+/* JOIN US SECTION */
+.joinus-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.join-tagline {
+    font-size: 1.3rem;
+    color: #d0eaff;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Cards */
+.join-cards {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.join-card {
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid #00eaff50;
+    box-shadow: 0 0 18px rgba(0,255,255,0.18);
+    transition: 0.3s ease;
+}
+
+.join-card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px #00eaff;
+}
+
+/* Role list */
+.roles-heading {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    background: linear-gradient(90deg,#c86bf3,#4f8dfd,#2ce3c8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.role-list {
+    max-width: 700px;
+    margin: auto;
+    text-align: left;
+    font-size: 1.2rem;
+    color: #d7eaff;
+    line-height: 1.7;
+}
+
+.role-list span {
+    color: #2ce3c8;
+    font-weight: 700;
+}
+
+/* Apply Button */
+.apply-box {
+    margin-top: 30px;
+}
+
+.apply-btn {
+    padding: 14px 32px;
+    font-size: 1.25rem;
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#4f8dfd,#2ce3c8);
+    box-shadow: 0 0 20px rgba(0,255,255,0.25);
+    transition: .3s ease;
+}
+
+.apply-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 35px #2ce3c8;
+}
+
+.timeline-item {
+    margin: 50px 0;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.7s ease-out;
+}
+
+.timeline-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-year {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.timeline-content {
+    font-size: 1.3rem;
+    color: #d7eaff;
+    background: rgba(255,255,255,0.03);
+    padding: 15px 20px;
+    border-radius: 12px;
+    border-left: 3px solid #2ce3c8;
+    box-shadow: 0 0 20px rgba(44, 227, 200, 0.2);
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+    .timeline-container {
+        width: 90%;
+        padding-left: 20px;
+    }
+    .timeline-content {
+        font-size: 1.1rem;
+    }
+    .timeline-year {
+        font-size: 1.6rem;
+    }
+}
+
+
+    .contact-links a {
+        color: white;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+
+    .contact-links a:hover {
+        text-decoration: underline;
+    }
+
+    header {
+        position: fixed;
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        background-color: #131e35;
+        filter: drop-shadow(2px 2px 10px #04060c);
+        height: 69px;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 999;
+    }
+
+    header h1 {
+        padding-left: 20px;
+        display: flex;
+        font-size: 40px;
+        font-weight: 1000;
+        background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .first-content {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Left-side heading layout */
+    .first-content h1 {
+        flex: 1;
+        text-align: left;
+        /* Move whole heading to LEFT */
+        font-size: 6.4rem;
+        /* increased to match larger spline */
+        line-height: 1.05;
+        margin-left: 60px;
+        /* nudge heading to the right */
+    }
+
+    /* Ensure WE is on top, animated text below */
+    .mainheading {
+        display: block;
+    }
+
+    #element {
+        display: block;
+        /* Forces new line */
+        margin-top: 10px;
+        /* Small spacing */
+    }
+
+    /* Right-side Spline viewer */
+    .first-content spline-viewer {
+        flex: 0 0 auto;
+        max-width: 1000px;
+        /* doubled size */
+        width: 1000px;
+        height: 800px;
+        /* doubled height */
+    }
+
+    /* Adjust typed.js text inside the hero to scale with heading */
+    .first-content #element {
+        display: block;
+        font-size: 0.85em;
+        /* proportionally slightly smaller than the main WE */
+        margin-top: 8px;
+    }
+
+    /* Responsive: keep layout usable on narrower screens */
+    @media (max-width: 1200px) {
+        .first-content h1 {
+            font-size: 4.6rem;
+            margin-left: 20px;
+        }
+
+        .first-content spline-viewer {
+            width: 520px;
+            max-width: 48%;
+            height: 420px;
+        }
+    }
+
+    @media (max-width: 900px) {
+        .first-content {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .first-content h1 {
+            font-size: 3.2rem;
+            text-align: center;
+        }
+
+        /* hide the Spline robot on small screens to avoid heavy rendering and layout issues */
+        .first-content spline-viewer {
+            display: none;
+        }
+
+        .first-content #element {
+            font-size: 0.9em;
+        }
+    }
+
+    /* Team cards - improve mobile responsiveness */
+    @media (max-width: 900px) {
+        .card-grid {
+            grid-template-columns: 1fr !important;
+            gap: 18px;
+            padding: 0 16px;
+        }
+
+        .team-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            transform: none;
+            /* remove 3d hover transform on mobile */
+        }
+
+        .team-card img {
+            width: 160px;
+            height: 160px;
+            margin-bottom: 12px;
+        }
+
+        .team-card h3 {
+            margin: 8px 0 6px;
+            font-size: 1.1rem;
+        }
+
+    }
+
+
+    .headerlinks { display:flex; padding-right:20px; gap:12px; }
+    .headerlinks a{
+        display:inline-flex; align-items:center; justify-content:center;
+        text-decoration:none; color:#eaf6ff; font-weight:700;
+        padding:6px 10px; min-width:64px; height:30px; line-height:1;
+        border-radius:12px; background:transparent; border:1px solid rgba(255,255,255,0.04);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+        transition: transform 280ms cubic-bezier(.2,.9,.2,1),
+                    background 320ms ease, color 240ms ease, box-shadow 320ms ease;
+        will-change:transform, background, color;
+    }
+    .headerlinks a:hover,
+    .headerlinks a:focus{
+        transform: translateY(-3px) scale(1.04);
+        background: linear-gradient(90deg,#2ce3c8,#4f8dfd,#c86bf3);
+        color: #031021;
+        box-shadow: 0 18px 40px rgba(46,138,255,0.12);
+        outline: none;
+    }
+    .headerlinks a:active{ transform: translateY(-1px) scale(0.995); }
+    .headerlinks a:focus-visible{ box-shadow: 0 0 0 4px rgba(44,236,200,0.12); }
+    @media (max-width:900px){ .headerlinks a{ min-width:52px; height:30px; padding:6px 10px; font-size:0.95rem } }
+
+    /* FAQ styles: smooth expand/collapse */
+    .faq-section .faq-container { margin-top: 8px; }
+    .faq-question {
+        width: 100%;
+        text-align: left;
+        padding: 18px;
+        font-size: 1.3rem;
+        cursor: pointer;
+        background: rgba(255,255,255,0.05);
+        border: 1px solid #00eaff60;
+        border-radius: 10px;
+        color: white;
+    }
+
+    .faq-answer {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        padding: 0 15px;
+        color: #ccecff;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        transition: max-height 0.36s cubic-bezier(.2,.8,.2,1), opacity 0.24s ease;
+    }
+
+    .faq-item.open .faq-answer {
+        opacity: 1;
+    }
+
+    /* Small icon on the right of question */
+    .faq-question::after {
+        content: '\25be';
+        float: right;
+        transition: transform 0.28s ease;
+        transform-origin: center;
+        color: #9ecfe6;
+    }
+
+    .faq-item.open .faq-question::after {
+        transform: rotate(180deg);
+    }
+
+
+    .login-dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    .login-btn {
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 1.05rem;
+        cursor: pointer;
+        padding: 4px 8px;
+    }
+
+    .login-btn:hover {
+        color: #2ce3c8;
+    }
+
+    .login-dropdown-content {
+        position: absolute;
+        right: 0;
+        top: calc(100% + 8px);
+        background: rgba(11, 18, 32, 0.98);
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        border-radius: 8px;
+        display: none;
+        min-width: 140px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        z-index: 1100;
+        overflow: hidden;
+    }
+
+    .login-dropdown-content a {
+        display: block;
+        padding: 10px 12px;
+        color: #e8f9ff;
+        text-decoration: none;
+        font-size: 0.95rem;
+    }
+
+    .login-dropdown-content a:hover {
+        background: rgba(46, 227, 200, 0.06);
+        color: #2ce3c8;
+    }
+
+    .login-dropdown:hover .login-dropdown-content,
+    .login-dropdown:focus-within .login-dropdown-content {
+        display: block;
+    }
+
+    .firstsection {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        font-size: 3.2rem;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 100px;
+    }
+
+    hr {
+        border: none;
+        height: 3px;
+        background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+        width: 80%;
+        margin: 50px auto;
+        border-radius: 10px;
+    }
+
+    .static-text {
+        line-height: 1.2;
+    }
+
+    #element {
+        display: inline-block;
+        min-height: 1em;
+    }
+
+    .mainheading {
+        display: inline-block;
+        line-height: 1.2;
+        height: 290px;
+    }
+
+    .section {
+        flex-direction: column;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        right: 75px;
+    }
+
+    .HEADING {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+        margin-bottom: 40px;
+        font-size: 1.5rem;
+    }
+
+    .para {
+        text-align: center;
+        display: flex;
+        font-size: 1.5rem;
+    }
+
+    .card-grid {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        gap: 30px;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card {
+        padding: 25px;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid #00eaff60;
+        box-shadow: 0 0 20px #00eaff40;
+        transition: 0.4s ease;
+        transform: perspective(700px) translateZ(0);
+    }
+
+    .card:hover {
+        transform: perspective(700px) translateZ(30px) scale(1.05);
+        box-shadow: 0 0 40px #00eaff;
+    }
+
+    .team-card {
+        text-align: center;
+        padding-bottom: 40px;
+        transform-style: preserve-3d;
+        transition: 0.5s;
+    }
+
+    .team-card:hover {
+        transform: rotateY(12deg) rotateX(8deg);
+    }
+
+    .team-card img {
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        border: 3px solid #00eaff;
+        box-shadow: 0 0 20px #00eaff;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: linear-gradient(to right, #001122, #000010);
+        color: #8adfff;
+        margin-top: 60px;
+    }
+
+    /* Carousel Styles */
+
+    .carousel {
+        position: relative;
+        width: 100%;
+        max-width: 550px;
+        max-height: 550px;
+        margin: auto;
+        overflow: hidden;
+        border-radius: 15px;
+    }
+
+    .slides img {
+        width: 100%;
+        display: none;
+        transition: opacity .5s ease;
+    }
+
+    .slides img.active {
+        display: block;
+    }
+
+    .carousel button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        border: none;
+        background: rgba(0, 0, 0, 0.4);
+        color: white;
+        padding: 10px;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+
+    /* ABOUT SECTION — IMAGE LEFT, TEXT RIGHT */
+    .about-section {
+        padding: 50px 5%;
+    }
+
+    .about-container {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        justify-content: center;
+    }
+
+    .about-image img {
+        width: 420px;
+        height: auto;
+        border-radius: 16px;
+        box-shadow: 0 0 25px rgba(0, 255, 255, 0.25);
+        border: 2px solid #00eaff80;
+    }
+
+    .about-text {
+        flex: 1;
+        text-align: left;
+    }
+
+    .about-text h1 {
+        font-size: 2.6rem;
+        margin-bottom: 20px;
+        background: linear-gradient(90deg, #c86bf3, #4f8dfd, #2ce3c8);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .about-text p {
+        font-size: 1.25rem;
+        margin-bottom: 16px;
+        line-height: 1.6;
+        color: #d7eaff;
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width: 900px) {
+        .about-container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .about-text {
+            text-align: center;
+        }
+
+        .about-image img {
+            width: 90%;
+        }
+    }
+</style>
+
+<body>
+    <header>
+        <h1>BUILDBOTICS</h1>
+        <div class="headerlinks">
+            <a href="#about">About</a>
+            <a href="#team">Members</a>
+            <a href="#events">Events</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#joinus">Join Us</a>
+             <a href="#faq">FAQ</a>
+            <a href="#contact">Contact Us</a>
+            
+           
+            
+            <a href="signin.html">Login</a>
+        </div>
+    </header>
+
+    <section id="firstsection" class="firstsection">
+        <div class="first-content">
+            <h1 class="mainheading static-text">
+                WE<br><span id="element"></span>
+            </h1>
+
+            <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.5/build/spline-viewer.js"></script>
+            <spline-viewer url="https://prod.spline.design/sPwwzLcf2uc3lQ08/scene.splinecode"></spline-viewer>
+        </div>
+        <hr>
+    </section>
+    <section id="about" class="about-section">
+        <div class="about-container">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="about-image">
+                <img src="logo.jpg" alt="BuildBotics">
+            </div>
+
+            <!-- RIGHT SIDE TEXT -->
+            <div class="about-text">
+                <h1>About BuildBotics</h1>
+                <p>
+                BuildBotics is a vibrant student-led robotics and innovation club dedicated to transforming curiosity into creation. The name “BuildBotics” comes from the blend of building and robotics, symbolizing our mission to engineer ideas into reality through technology, teamwork, and hands-on experimentation. We are a community of creators, coders, designers, and problem-solvers who believe that learning happens best when you build, break, and rebuild.<br><br>
+Over the years, BuildBotics has organized a series of impactful and high-energy events such as Robowars, Line Follower Challenges, Drone Racing, Tech Treasure Hunts, Ideathon, and immersive Workshops on AI, IoT, and Electronics Prototyping. Each event has strengthened our culture of innovation and inspired students to explore the future of intelligent machines. With every project and competition, our club continues to push boundaries and empower students to turn imaginative concepts into cutting-edge creations.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <hr>
+
+
+
+    <section class="section" id="team">
+        <div class="HEADING">
+            <h1>
+                Our Team
+            </h1>
+        </div>
+
+        <p id="para">
+            Meet the passionate individuals behind BuildBotics. Our team is composed of talented students from various
+            disciplines, all united by a common goal: to push the boundaries of robotics and innovation. Together, we
+            collaborate, learn, and grow, fostering an environment where creativity and technical skills thrive.
+        </p><br><br>
+
+        <div class="card-grid">
+
+            <div class="team-card card">
+                <img src="one.png">
+                <h3>Arjun Singh</h3> President
+            </div>
+
+            <div class="team-card card">
+                <img src="four.png">
+                <h3>Mehak Sharma</h3> Vice President
+            </div>
+
+            <div class="team-card card">
+                <img src="three.png">
+                <h3>Kabir Malhotra</h3> Technical Head
+            </div>
+
+            <div class="team-card card">
+                <img src="two.png">
+                <h3>Riya Talwar</h3> Creative Lead
+            </div>
+
+        </div>
+    </section>
+
+    <hr>
+    </section>
+
+    <section class="section" id="events">
+        <div class="HEADING">
+            <h1>Our Events</h1>
+        </div>
+        <div class="carousel">
+            <div class="slides">
+                <img src="c0.jpg" class="active">
+
+                <img src="c2.jpg">
+                <img src="c3.jpg">
+
+                <img src="c6.jpg">
+                <img src="c7.jpg">
+                <img src="c8.jpg">
+                <img src="c9.jpg">
+            </div>
+
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+        <hr>
+
+        </script>
+
+    </section>
+
+    <section id="achievements" style="padding: 80px 40px;">
+       <div class="HEADING">
+            <h1>Our Achievements</h1>
+        </div>
+
+        <div class="achievements-card" style="max-width:1200px; margin:0 auto;">
+            <table class="achievements-table"
+                style="width:100%; border-collapse:collapse; border-radius:14px; overflow:hidden; box-shadow:0 0 20px rgba(255,0,255,0.08); background:rgba(255,255,255,0.02);">
+                <thead>
+                    <tr>
+                        <th
+                            style="padding:14px; font-size:1.05rem; text-align:left; background:rgba(28, 77, 168, 0.341); color:#ffffff; font-weight:700;">
+                            Year</th>
+                        <th
+                            style="padding:14px; font-size:1.05rem; text-align:left; background:rgba(28, 77, 168, 0.341); color:#ffffff; font-weight:700;">
+                            Achievement</th>
+                        <th
+                            style="padding:14px; font-size:1.05rem; text-align:left; background:rgba(28, 77, 168, 0.341);; color:#ffffff; font-weight:700;">
+                            Team / Lead</th>
+                        <th
+                            style="padding:14px; font-size:1.05rem; text-align:left; background:rgba(28, 77, 168, 0.341); color:#fffffff9; font-weight:700;">
+                            Notes</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2025</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">National Robotics Championship — 1st
+                                Place</h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Autonomous rover design & obstacle course.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">RoverX / Lead: Aman S.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Prize ₹15,000 + mentor support.</td>
+                    </tr>
+
+
+
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2024</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">State Level RoboWar — 1st Place</h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Custom combat bot with modular arms.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">WarBots / Lead: Karan M.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Compared 40+ teams.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2024</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">Patent Filed — Modular Gripper
+                                System</h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Adaptive gripper for fragile objects.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">MechHands / Lead: Priyanka R.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Patent application no. pending.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2023</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">IEEE Conference — Paper Accepted
+                            </h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Paper on energy-efficient swarm algorithms.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">SwarmLab / Lead: Dr. S. Mehta</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Presented at IEEE ICC 2022.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2023</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">Govt. Grant — Student Startup Seed
+                            </h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Seed funding for automation startup pilot.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">AutoSense / Lead: Harsh V.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Grant ₹2,00,000.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2023</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">College Tech Expo — Best Demo</h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Interactive AR maintenance trainer.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">AR Maintainers / Lead: Suman T.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Selected for incubation.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2022</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">Outreach Workshops — 50+ Students
+                                Trained</h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Hands-on robotics bootcamps for schools.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">EducationCell / Lead: Aisha Q.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Continued year-round program.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="date-column" data-label="Year" style="padding:18px; font-weight:700; color:#00ccff;">
+                            2021</td>
+                        <td data-label="Achievement" style="padding:18px;">
+                            <h3 style="margin:0; font-size:1.15rem; color:#00ccff;">Hackathon — Best IoT Prototype</h3>
+                            <p style="margin:6px 0 0; color:#aaddff;">Smart greenhouse with sensor network.</p>
+                        </td>
+                        <td data-label="Team" style="padding:18px; color:#aaddff;">GreenSense / Lead: Vikram L.</td>
+                        <td data-label="Notes" style="padding:18px; color:#aaddff;">Prototype deployed on campus garden.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <hr>
+
+<section id="timeline" style="padding: 80px 0;">
+    <div class="HEADING">
+        <h1>Event Timeline</h1>
+    </div>
+
+    <div class="timeline-container">
+
+        <div class="timeline-item">
+            <div class="timeline-year">2021</div>
+            <div class="timeline-content">BuildBotics Club Founded</div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-content">First RoboWar Tournament</div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2023</div>
+            <div class="timeline-content">First Patent Filed</div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2024</div>
+            <div class="timeline-content">Drone & Aeromodelling Workshop</div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div class="timeline-content">National Robotics Championship</div>
+        </div>
+
+    </div>
+    <script>
+    const items = document.querySelectorAll(".timeline-item");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+        });
+    }, { threshold: 0.2 });
+
+    items.forEach(item => observer.observe(item));
+</script>
+<hr>
+
+<section id="joinus" class="joinus-section">
+    <div class="HEADING">
+        <h1>Join BuildBotics</h1>
+    </div>
+
+    <p class="join-tagline">
+        Become part of a community where ideas turn into intelligent machines.
+    </p>
+
+    <!-- WHY JOIN -->
+    <div class="join-cards">
+        <div class="join-card">
+            <h2>🚀 Hands-On Projects</h2>
+            <p>Work on real robots, drones, automation systems, and AI-driven innovations.</p>
+        </div>
+        <div class="join-card">
+            <h2>🤝 Team Collaboration</h2>
+            <p>Build with coders, designers, mechanical innovators, and thinkers.</p>
+        </div>
+        <div class="join-card">
+            <h2>🎯 Competitions & Events</h2>
+            <p>Represent the club in hackathons, robotics championships & tech fests.</p>
+        </div>
+        <div class="join-card">
+            <h2>🌱 Skill Growth</h2>
+            <p>Learn coding, mechanics, electronics, design, management & leadership.</p>
+        </div>
+    </div>
+
+    <br><br>
+
+    <!-- ROLES -->
+    <h2 class="roles-heading">Roles You Can Apply For</h2>
+    <ul class="role-list">
+        <li><span>💻 Coding Team</span> – AI, ML, Arduino, Raspberry Pi, automation programming.</li>
+        <li><span>🔧 Mechanical Team</span> – Bot chassis, mechanisms, prototyping, fabrication.</li>
+        <li><span>🎨 Design Team</span> – Posters, UI/UX, branding, video editing, creative content.</li>
+        <li><span>📋 Management Team</span> – Event planning, logistics, operations, communication.</li>
+    </ul>
+
+    <br><br>
+
+    <!-- RECRUITMENT TIMELINE -->
+    <h2 class="roles-heading">Recruitment Timeline</h2>
+
+    <div class="timeline-container">
+        <div class="timeline-item">
+            <h3 class="timeline-year">Step 1 — Form Submission</h3>
+            <p class="timeline-content">Fill the application form with your preferred domain & past experience.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3 class="timeline-year">Step 2 — Shortlisting</h3>
+            <p class="timeline-content">Our team reviews your application and selects candidates.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3 class="timeline-year">Step 3 — Interview / Task</h3>
+            <p class="timeline-content">Technical or creative task + short interview round.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3 class="timeline-year">Step 4 — Final Selection</h3>
+            <p class="timeline-content">Selected students officially join BuildBotics!</p>
+        </div>
+    </div>
+
+    <br><br>
+
+    <!-- APPLY BUTTON -->
+    <div class="apply-box">
+        <a href="application.html" target="_blank" class="apply-btn">
+            Apply Now
+        </a>
+    </div>
+
+</section>
+
+</section>
+
+
+    <!-- Optional small CSS snippet to match responsive behavior / labels for mobile -->
+    <style>
+        /* Keep styling consistent with schedule table behavior on small screens */
+        @media (max-width:768px) {
+            .achievements-table thead {
+                display: none;
+            }
+
+            .achievements-table,
+            .achievements-table tbody,
+            .achievements-table tr,
+            .achievements-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .achievements-table tr {
+                margin-bottom: 18px;
+                background: rgba(0, 10, 20, 0.7);
+                border-radius: 10px;
+                padding: 12px;
+                box-shadow: 0 0 10px rgba(0, 204, 255, 0.08);
+            }
+
+            .achievements-table td {
+                padding: 8px 4px;
+                border-bottom: none;
+            }
+
+            .achievements-table td:before {
+                content: attr(data-label);
+                font-weight: 700;
+                display: block;
+                margin-bottom: 6px;
+                color: #00ccff;
+                text-shadow: 0 0 4px rgba(0, 204, 255, 0.7);
+            }
+        }
+
+        /* Hover effect for desktop */
+        .achievements-table tbody tr:hover {
+            background: linear-gradient(90deg, rgba(255, 0, 255, 0.04), rgba(0, 204, 255, 0.04));
+            transform: translateY(-6px);
+            transition: all 0.25s ease;
+        }
+    </style>
+
+
+
+    </section>
+    <hr>
+
+<section id="faq" class="faq-section" style="padding:60px 5%;">
+    <div class="HEADING">
+        <h1>Frequently Asked Questions</h1>
+    </div>
+
+    <div class="faq-container" style="max-width:900px; margin:auto;">
+
+        <!-- FAQ ITEM 1 -->
+        <div class="faq-item" style="margin-bottom:20px;">
+            <button class="faq-question">Who can join BuildBotics?</button>
+            <div class="faq-answer">Anyone with an interest in robotics, coding, hardware, design, or tech innovation can join — no matter your branch or year!</div>
+        </div>
+
+        <!-- FAQ ITEM 2 -->
+        <div class="faq-item" style="margin-bottom:20px;">
+            <button class="faq-question">Do I need prior experience?</button>
+            <div class="faq-answer">Not at all! We welcome beginners. Our workshops and events are designed to teach you everything from the basics to advanced robotics.</div>
+        </div>
+
+        <!-- FAQ ITEM 3 -->
+        <div class="faq-item" style="margin-bottom:20px;">
+            <button class="faq-question">What events happen every year?</button>
+            <div class="faq-answer">RoboWars, Drone Racing, Line Followers, Ideathons, Hardware Hackathons, and hands-on robotics workshops are our yearly highlights.</div>
+        </div>
+
+        <!-- FAQ ITEM 4 -->
+        <div class="faq-item">
+            <button class="faq-question">Are workshops paid or free?</button>
+            <div class="faq-answer">Most workshops are free for club members. Some advanced sessions or material-based workshops may have a minimal fee.</div>
+        </div>
+
+    </div>
+    <section id="newsletter" class="newsletter-section">
+    <div class="newsletter-box">
+        <h1>Stay Updated</h1>
+        <p>Subscribe to receive:</p>
+
+        <ul>
+            <li>Event Alerts</li>
+            <li>Workshop Updates</li>
+            <li>Competition Announcements</li>
+        </ul>
+
+        <!-- Replace the link below with your actual Google Form link -->
+        <a href="subscribe.html" target="_blank" class="newsletter-btn">
+            Subscribe Now
+        </a>
+    </div>
+</section>
+</section>
+
+<script>
+    // Smooth FAQ toggle using max-height + opacity
+    document.querySelectorAll('.faq-question').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const answer = item.querySelector('.faq-answer');
+
+            // If already open, close it
+            if (item.classList.contains('open')) {
+                answer.style.maxHeight = 0;
+                answer.style.opacity = 0;
+                item.classList.remove('open');
+                return;
+            }
+
+            // Close other open items
+            document.querySelectorAll('.faq-item.open').forEach(openItem => {
+                const a = openItem.querySelector('.faq-answer');
+                a.style.maxHeight = 0;
+                a.style.opacity = 0;
+                openItem.classList.remove('open');
+            });
+
+            // Open this one: set maxHeight to scrollHeight to allow transition
+            item.classList.add('open');
+            // Need to compute scrollHeight after adding class so padding/margins apply
+            requestAnimationFrame(() => {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                answer.style.opacity = 1;
+            });
+        });
+    });
+</script>
+
+
+
+
+    <!-- Typed.js library -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['INNOVATE.', 'BUILD.', 'CREATE.'],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true
+        });
+    </script>
+
+
+
+    <footer id="contact">
+        <div class="container">
+
+            <p> © 2025 BuildBotics | Innovate • Build • Conquer</p>
+
+            <div class="contact-links">
+                <p>
+                    <a href="https://www.linkedin.com/company/buildbotics" target="_blank">LinkedIn: Buildbotics</a> |
+                    <a href="https://www.instagram.com/buildbotics.club" target="_blank">Instagram:
+                        @buildbotics.club</a> |
+                    <a href="mailto:buildbotics.contact@gmail.com">Gmail: buildbotics.contact@gmail.com</a> |
+                    <a href="tel:+911234567890">Phone: +91 12345 67890</a>
+                </p>
+            </div>
+
+
+            <a href="#firstsection" style="color: #00ccff; margin-top: 15px; display: inline-block;">Back to Top</a>
+
+        </div>
+    </footer>
+    <script>
+        let index = 0;
+        const imgs = document.querySelectorAll(".slides img");
+
+        function show(n) {
+            imgs.forEach(i => i.classList.remove("active"));
+            index = (n + imgs.length) % imgs.length;
+            imgs[index].classList.add("active");
+        }
+
+        document.querySelector(".next").onclick = () => show(index + 1);
+        document.querySelector(".prev").onclick = () => show(index - 1);
+
+        // Optional: Auto-slide every 4 sec
+        // setInterval(() => show(index + 1), 4000);
+    </script>
+<script>
+document.addEventListener("scroll", () => {
+    document.querySelectorAll(".timeline-item").forEach(item => {
+        let box = item.getBoundingClientRect().top;
+        if (box < window.innerHeight - 150) item.classList.add("show");
+    });
+});
+</script>
+
+
+
+</body>
+
+</html>

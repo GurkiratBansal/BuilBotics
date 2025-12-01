@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subscribe — BuildBotics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+</head>
+<style>
+  :root{--bg:#0b1220;--panel:rgba(255,255,255,0.03);--accent1:#c86bf3;--accent2:#4f8dfd;--accent3:#2ce3c8;--extend-left:240px;--expand-both:800px}
+  *{box-sizing:border-box;font-family:"Bricolage Grotesque",sans-serif}
+  body{margin:0;background:var(--bg);color:#eaf6ff;overflow-x:hidden}
+  header{position:fixed;top:0;left:0;right:0;height:69px;background:#131e35;display:flex;align-items:center;justify-content:space-between;padding:0 20px;filter:drop-shadow(2px 2px 10px #04060c);z-index:999}
+  header h1{font-size:40px;font-weight:1000;background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .headerlinks{display:flex;padding-right:20px;gap:12px}
+  .headerlinks a{
+    display:inline-flex;align-items:center;justify-content:center;
+    text-decoration:none;color:#eaf6ff;font-weight:700;
+    padding:6px 10px;min-width:64px;height:30px;line-height:1;
+    border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.04);
+    box-shadow:0 6px 18px rgba(0,0,0,0.25);
+    transition: transform 280ms cubic-bezier(.2,.9,.2,1), background 320ms ease, color 240ms ease, box-shadow 320ms ease;
+    will-change:transform, background, color;
+  }
+  .headerlinks a:hover,
+  .headerlinks a:focus{
+    transform: translateY(-3px) scale(1.04);
+    background: linear-gradient(90deg,#2ce3c8,#4f8dfd,#c86bf3);
+    color: #031021;
+    box-shadow: 0 18px 40px rgba(46,138,255,0.12);
+    outline: none;
+  }
+  .headerlinks a:active{ transform: translateY(-1px) scale(0.995); }
+  .headerlinks a:focus-visible{ box-shadow: 0 0 0 4px rgba(44,236,200,0.12); }
+  @media (max-width:900px){ .headerlinks a{ min-width:52px; height:30px; padding:6px 10px; font-size:0.95rem } }
+
+  main{padding:110px 18px 80px;max-width:1100px;margin:0 auto;position:relative}
+  .panel{background:var(--panel);border:1px solid rgba(0,234,255,0.06);border-radius:14px;padding:36px;box-shadow:0 12px 50px rgba(0,234,255,0.02);display:flex;gap:28px;align-items:center}
+  /* make the panel flow in the document so footer sits below it; robot remains fixed */
+  .panel{position:relative;z-index:20;margin:72px auto;width:clamp(760px,70vw,1200px);max-width:1200px}
+
+  /* container to place robot and panel side-by-side */
+  .subscribe-wrap{display:flex;align-items:center;gap:24px;position:relative}
+
+  /* decorative cute robot placed to the left of the panel (not behind) */
+  .cutierobo{
+    /* centered on the Y axis with refined float around the center */
+    position:fixed;
+    left:-275px; /* nudged 40px left from previous -120px */
+    top:50%; /* center vertically */
+    width:1080px; /* requested wider robot */
+    flex:0 0 1080px;
+    max-width:78vw;
+    height:auto;
+    filter: drop-shadow(0 50px 120px rgba(0,0,0,0.75)) drop-shadow(0 10px 34px rgba(0,0,0,0.55));
+    transition:filter 220ms ease, transform 220ms ease, opacity 220ms ease;
+    pointer-events:none;
+    background:transparent;
+    will-change:transform;
+    animation: floaty 6s ease-in-out infinite;
+    z-index:12;
+  }
+
+  @keyframes floaty{
+    /* animate around the centered baseline (translateY(-50%)) */
+    0%{transform:translateY(-50%) rotate(-2deg) scale(1)}
+    40%{transform:translateY(-64%) rotate(2deg) scale(1.02)}
+    60%{transform:translateY(-56%) rotate(1deg) scale(1.01)}
+    100%{transform:translateY(-50%) rotate(-2deg) scale(1)}
+  }
+
+  .content{flex:1}
+    /* push panel right so it doesn't overlap the fixed robot
+      Expand the panel leftwards by translating it and increasing width by --extend-left
+      This keeps the PNG in the same place while the form grows toward it. */
+     /* restore normal flow on smaller screens */
+     .panel{margin-left:0;width:clamp(760px,70vw,1200px);max-width:1200px;transform:none}
+  h2{font-size:2.6rem;margin:0 0 8px;background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  p.lead{color:#bfefff;margin:0 0 18px}
+
+  .form{display:flex;flex-direction:column;gap:14px}
+  input[type="email"], textarea{width:100%;padding:18px 16px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:#eaf6ff;font-size:1.05rem}
+  textarea{min-height:140px;resize:vertical}
+  .submit-row{display:flex;gap:12px;align-items:center}
+  .btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;padding:16px 22px;border-radius:12px;border:none;cursor:pointer;font-weight:800;font-size:1.05rem}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+  /* layout adjustments for smaller screens */
+  @media (max-width:1000px){
+    .panel{flex-direction:column;text-align:center}
+    .subscribe-wrap{flex-direction:column}
+    .cutierobo{width:520px;flex:0 0 520px;margin-bottom:12px;animation:none}
+    /* reset anchored margin and make panel full-width on narrower viewports */
+    .panel{position:relative;margin-left:0;width:100%;max-width:100%;transform:none;top:auto}
+  }
+
+  @media (max-width:720px){
+    main{padding:90px 12px}
+    h2{font-size:2rem}
+    input[type="email"],textarea{padding:14px}
+    .btn{width:100%}
+    .submit-row{flex-direction:column}
+  }
+
+  footer{margin-top:24px;text-align:center;color:#8adfff;padding:18px}
+</style>
+
+<body>
+  <header>
+    <h1>BUILDBOTICS</h1>
+    <div class="headerlinks">
+      <a href="index.html">Home</a>
+      <a href="signin.html">Sign In</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="subscribe-wrap">
+      <img src="cutierobo.png" alt="Cute robot" class="cutierobo" aria-hidden="true">
+      <div class="panel">
+      <div class="content">
+        <h2>Stay in the loop</h2>
+        <p class="lead">Subscribe to receive event alerts, workshop notifications, and the latest project showcases from BuildBotics.</p>
+
+        <form id="subscribeForm" class="form" aria-label="Subscribe form">
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required aria-required="true">
+
+          <label for="desc">Short message (optional)</label>
+          <textarea id="desc" name="desc" placeholder="Why do you want to subscribe?" aria-label="description"></textarea>
+
+          <div class="submit-row">
+            <button type="button" class="btn ghost" onclick="location.href='index.html'">Maybe later</button>
+            <button type="submit" class="btn">Subscribe</button>
+          </div>
+        </form>
+      </div>
+      </div>
+    </div>
+
+    <footer>© 2025 BuildBotics | Innovate • Build • Conquer</footer>
+  </main>
+
+  <script>
+    document.getElementById('subscribeForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const obj = Object.fromEntries(data.entries());
+      if(!obj.email){ alert('Please enter a valid email'); return; }
+      alert('Thanks! You\'re subscribed — we will contact you at ' + obj.email);
+      console.log('Subscribe:', obj);
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

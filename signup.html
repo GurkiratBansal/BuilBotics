@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up — BuildBotics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+</head>
+<style>
+    html { scroll-behavior: smooth; }
+    * { padding:0; margin:0; border:0; font-family: "Bricolage Grotesque", sans-serif; }
+    body { background-color:#0b1220; color:white; }
+    header { position: fixed; align-items:center; display:flex; justify-content:space-between; background-color:#131e35; filter:drop-shadow(2px 2px 10px #04060c); height:69px; top:0; left:0; right:0; z-index:999; }
+    header h1{ padding-left:20px; display:flex; font-size:40px; font-weight:1000; background:linear-gradient(90deg,#c86bf3,#4f8dfd,#2ce3c8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .headerlinks { display:flex; padding-right:20px; gap:12px; }
+    .headerlinks a{
+        display:inline-flex; align-items:center; justify-content:center;
+        text-decoration:none; color:#eaf6ff; font-weight:700;
+        padding:6px 10px; min-width:64px; height:30px; line-height:1;
+        border-radius:12px; background:transparent; border:1px solid rgba(255,255,255,0.04);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+        transition: transform 280ms cubic-bezier(.2,.9,.2,1),
+                    background 320ms ease, color 240ms ease, box-shadow 320ms ease;
+        will-change:transform, background, color;
+    }
+    .headerlinks a:hover,
+    .headerlinks a:focus{
+        transform: translateY(-3px) scale(1.04);
+        background: linear-gradient(90deg,#2ce3c8,#4f8dfd,#c86bf3);
+        color: #031021;
+        box-shadow: 0 18px 40px rgba(46,138,255,0.12);
+        outline: none;
+    }
+    .headerlinks a:active{ transform: translateY(-1px) scale(0.995); }
+    .headerlinks a:focus-visible{ box-shadow: 0 0 0 4px rgba(44,236,200,0.12); }
+
+    @media (max-width:900px){ .headerlinks a{ min-width:52px; height:30px; padding:6px 10px; font-size:0.95rem } }
+
+    html, body { font-size: 18px; }
+    .auth-wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; padding-top:96px; }
+    .auth-card { width:100%; max-width:940px; background: rgba(255,255,255,0.035); border:1px solid rgba(0,234,255,0.09); box-shadow:0 0 40px rgba(0,234,255,0.04); border-radius:16px; padding:36px; display:flex; gap:36px; align-items:center; }
+    .auth-left { flex:1; }
+    .auth-left h2 { font-size:3.2rem; margin-bottom:14px; background:linear-gradient(90deg,#c86bf3,#4f8dfd,#2ce3c8); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .auth-left p { color:#bfefff; line-height:1.6; font-size:1.05rem; }
+    .auth-form { flex:1; }
+    .auth-form form { display:flex; flex-direction:column; gap:16px; }
+    input[type="text"], input[type="email"], input[type="password"] { background: rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); padding:14px 16px; color:#eaf6ff; border-radius:10px; outline:none; font-size:1rem; }
+    input::placeholder { color:#9ecfe6; }
+    .btn { background: linear-gradient(90deg,#c86bf3,#4f8dfd); color:white; padding:14px 16px; border-radius:10px; cursor:pointer; border:none; font-weight:800; font-size:1.05rem; }
+    .muted { color:#9ecfe6; font-size:0.98rem; }
+
+    @media (max-width:900px){ .auth-card { flex-direction:column; padding:20px; } .auth-left { text-align:center; } }
+    @media (max-width:900px){
+        .auth-card { flex-direction:column; padding:20px; }
+        .auth-left { text-align:center; }
+        .auth-form { width:100%; }
+        .auth-form form { width:100%; }
+        input[type="text"], input[type="email"], input[type="password"] { width:100%; box-sizing:border-box; }
+        .btn { width:100%; }
+    }
+
+    footer { text-align:center; padding:20px; background:linear-gradient(to right,#001122,#000010); color:#8adfff; margin-top:40px; }
+</style>
+
+<body>
+    <header>
+        <h1>BUILDBOTICS</h1>
+        <div class="headerlinks">
+            <a href="index.html">Home</a>
+            <a href="signin.html">Sign In</a>
+        </div>
+    </header>
+
+    <main class="auth-wrap">
+        <div class="auth-card">
+            <div class="auth-left">
+                <h2>Create your account</h2>
+                <p>Join BuildBotics to participate in projects, events and get access to member resources.</p>
+            </div>
+
+            <div class="auth-form">
+                <form action="#" onsubmit="event.preventDefault(); alert('Account created (demo)')">
+                    <input type="text" placeholder="Full name" required>
+                    <input type="email" placeholder="Email address" required>
+                    <input type="password" placeholder="Password" required>
+                    <input type="password" placeholder="Confirm password" required>
+                    <button class="btn" type="submit">Create account</button>
+                    <p class="muted">Already have an account? <a href="signin.html" style="color:#2ce3c8; text-decoration:none;">Sign in</a></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2025 BuildBotics | Innovate • Build • Conquer
+    </footer>
+
+</body>
+
+</html>
